@@ -1,0 +1,73 @@
+body {
+    font-family: serif; 
+    margin: 40px; /*for removing default margin in starting*/
+}
+
+body{
+    background-color:bisque ;
+}
+.container {
+    padding: 10px;/* sets the margin b/w container border and text inside the containe r*/
+    border: 1px solid black; 
+    background-color: beige ;
+}
+
+h1 {
+    text-align: left;
+    color: blue; 
+}
+
+
+input[type="text"], input[type="number"], #search-input {  /*use to style text input boxes i.e, only applied on that input whose input stle is text. */
+    width: 150px; 
+    margin: 5px;
+    padding: 2px;
+    border: 1px solid gray;
+}
+
+label {
+    display: inline-block; /* Keeping labels inline  default me label inline element hota hai*/
+    width: 100px; /* Fixed width for alignment */
+    font-weight: bold; /*bolding label text for clear visibility */
+}
+
+.input-group {
+    margin-bottom: 5px;
+}
+
+
+button {
+    padding: 4px 8px;
+    margin: 5px;
+    cursor: pointer;
+    background-color: lightgray;
+    border: 2px outset buttonface; 
+}
+
+/* Table Styling - Bare bones */
+#student-table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse; /* to join rows and columns */
+}
+
+#student-table th, #student-table td {
+    border: 1px solid black; 
+    padding: 4px;
+    font-size: 15px;
+}
+
+#student-table th {
+    background-color: silver;
+}
+
+/* Action button coloring */
+.edit-btn {
+    background-color: green;
+    color: white;
+}
+
+.delete-btn {
+    background-color: red;
+     color:white;
+}
